@@ -1,0 +1,6 @@
+module encoder
+typeinfo appencoder.qmltypes
+prefer :/qt/qml/encoder/
+Main 254.0 Main.qml
+depends QtQuick
+

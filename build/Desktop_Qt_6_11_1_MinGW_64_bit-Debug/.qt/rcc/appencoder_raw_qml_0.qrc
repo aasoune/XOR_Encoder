@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/encoder/">
+    <file alias="Main.qml">C:/Users/daiya/qt_projects/encoder/Main.qml</file>
+  </qresource>
+</RCC>
+

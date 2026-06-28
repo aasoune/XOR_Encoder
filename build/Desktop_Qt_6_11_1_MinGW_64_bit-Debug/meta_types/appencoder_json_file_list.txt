@@ -1,0 +1,2 @@
+C:/Users/daiya/qt_projects/encoder/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appencoder_autogen/include/../EWIEGA46WW/moc_controller.cpp.json
+C:/Users/daiya/qt_projects/encoder/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appencoder_autogen/include/../EWIEGA46WW/moc_fileencoder.cpp.json

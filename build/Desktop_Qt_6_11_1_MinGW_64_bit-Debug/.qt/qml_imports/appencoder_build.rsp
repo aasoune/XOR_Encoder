@@ -1,0 +1,14 @@
+-rootPath
+C:/Users/daiya/qt_projects/encoder
+-cmake-output
+-output-file
+C:/Users/daiya/qt_projects/encoder/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/qml_imports/appencoder_build.cmake
+-importPath
+C:/Users/daiya/qt_projects/encoder/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug
+-importPath
+C:/Users/daiya/qt_projects/encoder/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/encoder
+-importPath
+C:/Qt/6.11.1/mingw_64/qml
+-qrcFiles
+C:/Users/daiya/qt_projects/encoder/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_encoder.qrc
+C:/Users/daiya/qt_projects/encoder/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appencoder_raw_qml_0.qrc

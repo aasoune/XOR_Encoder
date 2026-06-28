@@ -1,0 +1,14 @@
+-I
+C:/Users/daiya/qt_projects/encoder/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug
+-I
+C:/Users/daiya/qt_projects/encoder/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/encoder
+-I
+C:/Users/daiya/qt_projects/encoder/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug
+-I
+C:/Qt/6.11.1/mingw_64/qml
+--resource
+C:/Users/daiya/qt_projects/encoder/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_encoder.qrc
+--resource
+C:/Users/daiya/qt_projects/encoder/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appencoder_raw_qml_0.qrc
+--module
+encoder

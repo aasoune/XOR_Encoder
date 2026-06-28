@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/encoder">
+    <file alias="qmldir">C:/Users/daiya/qt_projects/encoder/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/encoder/qmldir</file>
+  </qresource>
+</RCC>
+
